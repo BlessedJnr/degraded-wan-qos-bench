@@ -1,0 +1,12 @@
+# Packet captures & logs
+*.pcap
+*.pcapng
+*.log
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
